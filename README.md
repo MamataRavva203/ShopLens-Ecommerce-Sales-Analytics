@@ -33,3 +33,45 @@ Completed:
 - Database schema created
 - Sample data inserted
 - 8 SQL queries created
+
+## Week 2 – Advanced SQL & Order Items
+
+### Objective
+Extend the ShopLens e-commerce database by creating an `order_items` table and performing JOIN, aggregate, and analytical SQL queries.
+
+### Order Items
+Created the `order_items` table with the following fields:
+
+- `order_item_id` – Primary Key
+- `order_id` – Foreign Key
+- `product_id` – Foreign Key
+- `quantity` – Quantity of the product
+- `unit_price` – Price per item
+
+The database contains **120 order item records across 40 orders**, with **3 items per order**.
+
+### Week 2 SQL Queries
+
+1. **Order Details** – Joined orders, customers, products, and order_items to display complete order information and line totals.
+2. **Revenue by Category** – Calculated total revenue for each product category.
+3. **Monthly Revenue** – Calculated total revenue month-wise.
+4. **Customer Total Spending** – Identified customers whose total spending is greater than 2000.
+5. **Unsold Products** – Identified products that have not appeared in order_items.
+6. **Quantity Sold by Category** – Calculated total quantity sold for each category.
+7. **Average Product Price by Category** – Calculated average product price for each category.
+8. **Customer Order Summary** – Calculated total orders and total items for each customer.
+
+### Week 2 Screenshots
+
+- `Week2_Query1_Order_Details.png`
+- `Week2_Query2_Revenue_By_Category.png`
+- `Week2_Query3_Monthly_Revenue.png`
+- `Week2_Query4_Customer_Total_Spending.png`
+- `Week2_Query5_Unsold_Products.png`
+- `Week2_Query6_Quantity_Sold_By_Category.png`
+- `Week2_Query7_Average_Price_By_Category.png`
+- `Week2_Query8_Customer_Order_Summary.png`
+
+### Week 2 Status
+
+**Completed**
